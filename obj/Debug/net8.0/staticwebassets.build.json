@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "FLWjQYVKem+dh/OD5vzBUBoMvRNeJ9j8DooJwJRZDKM=",
+  "Source": "ApiRestProductos",
+  "BasePath": "_content/ApiRestProductos",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
